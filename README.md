@@ -6,8 +6,9 @@
 </p>
 
 <p align="center">
+  <a href="https://www.linkedin.com/in/aiju-kinoshita">LinkedIn</a> • 
   <a href="https://github.com/AKinoshita0915">GitHub</a> • 
-  <a href="https://www.linkedin.com/in/aiju-kinoshita">LinkedIn</a>
+  <a href="https://huggingface.co/akinoshi">Hugging Face</a>
 </p>
 
 ---
